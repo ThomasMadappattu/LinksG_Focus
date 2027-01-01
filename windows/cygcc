@@ -1,0 +1,8 @@
+#!/bin/sh
+# Compiler wrapper for cross-building with the old configure script, which looks
+# for test programs without the .exe ending. SYSROOT is the Cygwin tree.
+out=; prev=
+for a in "$@"; do [ "$prev" = -o ] && out=$a; prev=$a; done
+x86_64-pc-cygwin-gcc -idirafter "$SYSROOT/usr/include/w32api" "$@" || exit $?
+case $out in conftest) [ -f conftest.exe ] && cp conftest.exe conftest;; esac
+exit 0

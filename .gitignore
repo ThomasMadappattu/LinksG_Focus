@@ -1,0 +1,24 @@
+# JavaScript build tools
+node_modules/
+
+# Builds. Use a separate folder; see docs/BUILDING.md
+/build*/
+/release/
+*.o
+*.exe
+/links
+/links-g
+/Makefile
+/config.h
+/config.log
+/config.cache
+/config.status
+/stamp-h
+
+# Editors and systems
+*~
+*.swp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

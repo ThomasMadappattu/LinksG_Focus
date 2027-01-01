@@ -1,0 +1,13 @@
+{
+  "name": "links-focus-runtime",
+  "private": true,
+  "description": "JavaScript side of Links Focus. Run: npm install && node build.mjs",
+  "type": "module",
+  "dependencies": {
+    "@mozilla/readability": "0.6.0",
+    "beautiful-mermaid": "1.1.3",
+    "esbuild": "0.28.2",
+    "linkedom": "0.18.15",
+    "marked": "18.4.5"
+  }
+}
